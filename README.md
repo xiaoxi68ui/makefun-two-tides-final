@@ -1,8 +1,8 @@
 # TWO TIDES, ONE LIE: every wrong tap floods a street — bank the clue or drown the clock. 36 scenes, 288 differences, 12 tools, 48 curios
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--spot--the--difference--game-ff2d78)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![play](https://img.shields.io/badge/play-game%2Findex.html-0d7a3a)](game/index.html)
-[![license](https://img.shields.io/badge/license-MIT-f2b84b)](LICENSE)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xiaoxi68ui/makefun-two-tides-final/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xiaoxi68ui/makefun-two-tides-final/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 Two pictures. Eight differences. One of them is lying.
 
