@@ -43,7 +43,7 @@ Screenshot presets: `game/index.html?shot=cover`, `?shot=map`,
 
 ```sh
 node --test          # 288 differences tappable, 12 tools, flood, bank, saves
-node main.ts         # writes the dossier (MAKEFUN_OUTPUT_DIR respected)
+node main.ts         # copies game/ + screenshots/, writes dossier.json via vendor/makefun-game.ts (MAKEFUN_OUTPUT_DIR respected)
 ```
 
 The game core (`game/js/game-core.js`) is pure logic with no canvas
